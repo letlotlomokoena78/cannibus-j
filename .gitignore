@@ -1,0 +1,5 @@
+node_modules/
+.env
+*.log
+adminAccounts.json
+logs.jsonl

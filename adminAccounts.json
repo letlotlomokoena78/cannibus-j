@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "accounts": [
+    {
+      "id": "53060b88-de79-46b0-8c08-f7d141da2992",
+      "name": "System Owner",
+      "email": "owner@example.com",
+      "role": "owner",
+      "active": true,
+      "passwordSalt": "lukpVJ9KQ9T+WeOFHhA/26+CW1osBVlYKmFz4c5x7Aw=",
+      "passwordHash": "u3OnZNafEYrc/SdE+wt/WKBOjCdN0BZYFfU7sipvtquch0PnoU6GF2oQKRo6qIp+tleJLxZxgBiM6yO2MknztQ==",
+      "failedAttempts": 0,
+      "lockedUntil": 0,
+      "createdAt": "2026-12-25T09:52:24.768Z",
+      "updatedAt": "2026-12-25T10:25:40.961Z"
+    },
+    {
+      "id": "8fef3a7a-f13c-449b-bcc4-8f42201b2ef4",
+      "name": "Letlotlo Mokoena",
+      "email": "letlotlomokoena78@gmail.com",
+      "role": "admin",
+      "active": true,
+      "passwordSalt": "WIjwQ4cfx9xlm7fGdiipnpO1lq/qZnXI7PHjMAgIGwU=",
+      "passwordHash": "3TkIY3e9beeS9vdyFe6Cezw5PxUNoD4Tf7+QeavIOkwrhOFZBaBKpPYVNls4gCrjtuKxcV8QTZVot6AQqxCkiw==",
+      "failedAttempts": 0,
+      "lockedUntil": 0,
+      "createdAt": "2026-12-25T10:00:02.627Z",
+      "updatedAt": "2026-12-25T10:04:02.179Z"
+    }
+  ]
+}
